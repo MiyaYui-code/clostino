@@ -1,0 +1,28 @@
+#Maven
+#Mavenビルド成果物が格納されるディレクトリ（/=ディレクトリであることを示す）
+target/
+#除外ルールの例外を示す（!=「除外しない」)
+#Maven Wrapperの実行に必要なJARファイルは管理対象に含める
+!.mvn/wrapper/maven-wrapper.jar
+
+#IDE
+#.idea/・*.iml…inteliJ IDEAの設定ファイル
+#*.iml=A.iml、B.iml、ABC.imlなど…全ての「.iml」が対象
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+#OS
+#macOSが生成するディレクトリ情報ファイル
+.DS_Store
+#Windowsが生成するサムネイルキャッシュファイル
+Thumbs.db
+#→これらはOSが自動生成するファイルなので、バージョン管理には不要
+
+#Logs
+*.log
+
+#Temporary files
+*.tmp
